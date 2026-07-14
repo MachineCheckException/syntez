@@ -1,0 +1,3 @@
+slices/*
+!slices/.gitkeep
+*.wav
